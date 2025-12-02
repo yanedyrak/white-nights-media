@@ -1,0 +1,106 @@
+.weather-widget {
+  padding: 12px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  margin-top: 130px;
+  z-index: -11;
+  border-radius: 10px;
+  width: 223px;
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3) inset,
+    /* Внутренняя рамка */ 4px 4px 12px 0 rgba(255, 255, 255, 0.12) inset; /* Ваш существующий внутренний shadow */
+  background: linear-gradient(
+      to bottom right,
+      rgba(255, 255, 255, 0.2) 0%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    rgba(179, 165, 152, 0.4);
+}
+
+.weather-widget-time {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.weather-widget-date {
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.weather-widget-line {
+  margin: 8px 0;
+  width: 100%;
+  height: 2px;
+  background-color: #999;
+}
+
+.weather-widget-content {
+  width: 100%;
+  display: flex;
+  gap: 24px;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.weather-widget-visual {
+  gap: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.weather-icon {
+  width: 72px;
+  height: 72px;
+}
+
+.weather-widget-temp {
+  text-align: center;
+  font-size: 52px;
+  font-weight: 600; /* Жирный для температуры */
+  line-height: normal;
+  letter-spacing: -3.9px;
+}
+
+.weather-widget-temp-state {
+  text-align: center;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.weather-widget-data-line {
+  display: flex;
+  align-items: center;
+}
+
+.weather-small-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.weather-widget-data {
+  width: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.weather-widget-data-value {
+  margin-left: 9px;
+}
+
+.weather-bold-text {
+  font-weight: 900;
+}
+
+.weather-widget-data-value {
+  font-weight: 400; /* Обычный шрифт для всего текста */
+}

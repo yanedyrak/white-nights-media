@@ -1,0 +1,11 @@
+export const UP_SCALE = 10000;
+export const PATH_WIDTH = 5;
+export const STATION_RADIUS = 8;
+export const STATION_OUTLINE_WIDTH = 4;
+export const BACKGROUND_COLOR = 0x111111;
+export const PATH_COLOR = 0xed1c24;
+export const BUS_COLOR = 0xfcd500;
+export const UNPASSED_STATION_COLOR = 0xcccccc;
+export const BASE_ICON_SIZE = 30;
+export const CLUSTER_RADIUS_BASE = 10;
+export const CLUSTER_COLOR = 0x896f58;

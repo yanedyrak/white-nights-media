@@ -1,0 +1,13 @@
+.transferLabel {
+    color: #FFF;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 150%;
+}
+
+.transfer-line {
+    gap: 0px;
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+}

@@ -1,0 +1,191 @@
+.side-menu {
+  box-sizing: border-box;
+  padding-top: 46px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  width: 288px;
+  position: relative;
+  background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.2) 0%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    #806c59;
+}
+
+.side-menu-label {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.appeal-button {
+  color: black;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: #fcd500;
+  font-size: 16px;
+  margin-top: 120px;
+  font-weight: 500;
+}
+
+.side-menu-buttons {
+  width: 220px;
+  margin-top: 130px;
+}
+
+.side-menu-button {
+  background-color: #fff;
+  color: #000;
+  text-align: center;
+  padding: 8px 16px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+}
+
+.carrier-logo {
+  margin-top: 150px;
+  width: 80%;
+}
+
+.side-menu-description {
+  margin-top: 36px;
+  text-align: center;
+  font-size: 16px;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 150%; /* 24px */
+}
+
+.side-menu-tag {
+  position: absolute;
+  z-index: 1;
+  bottom: 32px;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 130%; /* 20.8px */
+}
+
+.side-menu-control-panel {
+  margin-left: 30px;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 32px;
+}
+
+.side-menu-open {
+  margin-right: 10px;
+}
+
+.side-menu-control-buttons {
+  position: fixed;
+  display: flex;
+  bottom: 32px;
+}
+
+.side-menu-control-buttons {
+  position: fixed;
+  display: flex;
+  bottom: 32px;
+}
+
+.side-menu-sights-title {
+  overflow: hidden;
+  z-index: 10;
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 13px;
+  padding-top: 13px;
+  border-bottom: 2px solid #fff;
+  text-align: center;
+  font-family: "Roboto";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.side-menu-sights-title:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -2px;
+  width: 100px;
+  height: 7px;
+  background-color: #9c8e7e;
+  border-radius: 10px;
+}
+
+.side-menu-sights {
+  z-index: 10;
+  overflow: hidden;
+  top: 250px;
+  bottom: 0;
+  border-radius: 10px 10px 0px 0px;
+  background: linear-gradient(
+      114deg,
+      rgba(255, 255, 255, 0) 8.71%,
+      rgba(255, 255, 255, 0.16) 69.69%
+    ),
+    #806c59;
+  position: absolute;
+  width: 288px;
+}
+
+.side-menu-sights-block {
+  height: calc(85%);
+  overflow-y: scroll;
+  margin-left: 20px;
+  margin-top: 8px;
+  /* Добавленные стили для ручного скролла */
+  touch-action: none;
+  overscroll-behavior: contain;
+}
+
+.side-menu-sight {
+  padding-bottom: 2px;
+  margin-right: 20px;
+  margin-bottom: 6px;
+  margin-top: 6px;
+  border-bottom: 1px solid #a6a6a6;
+  font-family: "Roboto";
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 150%;
+}
+
+.pointer {
+}
+
+.side-menu-crest {
+  height: 120px;
+}
+
+.side-menu-control-lang-open {
+  gap: 10px;
+  display: inline-flex;
+}
+
+.side-menu-control-lang-open .active {
+  fill: #fff;
+}
+
+.back-to-nearest-button {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  left: 70px;
+  bottom: 20px;
+
+  transition: transform 0.1s ease;
+}

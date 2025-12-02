@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("/Roboto.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+}
+
+* {
+  color: white;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: black;
+  background-image: url("/bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.widget-layer {
+  position: absolute;
+  display: inline-flex;
+  left: 0;
+  top: 0;
+  z-index: 10;
+}

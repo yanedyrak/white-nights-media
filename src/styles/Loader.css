@@ -1,0 +1,48 @@
+.loading-gif {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.loading-info {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 14px;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 6px;
+  z-index: 1000000;
+  font-family: monospace;
+  line-height: 1.4;
+  max-width: 500px;
+  word-wrap: break-word;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.offline-message {
+  margin-top: 20px;
+  text-align: center;
+  color: white;
+}
+
+.offline-message p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.offline-subtitle {
+  font-size: 14px !important;
+  font-weight: 300 !important;
+  opacity: 0.8;
+  margin-top: 8px !important;
+}

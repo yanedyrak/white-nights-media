@@ -1,0 +1,118 @@
+.left-widget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  left: 316px;
+  top: 500px;
+  z-index: 10;
+  width: 316px;
+  min-height: 350px;
+  border-radius: 10px;
+  background: linear-gradient(
+      114deg,
+      rgba(255, 255, 255, 0) 8.71%,
+      rgba(255, 255, 255, 0.16) 69.69%
+    ),
+    #806c59;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.left-widget-header {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  padding: 8px 8px 0 0;
+}
+
+.left-widget-close-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.1s ease;
+}
+
+.left-widget-close-btn:active {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.left-widget-content {
+  padding: 0px 10px 20px 10px;
+}
+
+.left-widget-title {
+  color: #fff;
+  font-family: "Roboto";
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 150%;
+}
+
+.left-widget-address {
+  margin-top: 2px;
+  color: #fff;
+  font-family: "Roboto";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.left-widget-text {
+  margin-top: 30px;
+  color: #fff;
+  font-family: "Roboto";
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 135%;
+  max-height: 200px; /* Пример ограничения высоты */
+  overflow-y: auto;
+  touch-action: none;
+  overscroll-behavior: contain;
+}
+
+.left-widget-image {
+  border-radius: 10px 10px 0 0;
+  margin: 4px;
+  width: 306px;
+  height: 175px;
+}
+
+.side-menu-sight-transfer {
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  padding-bottom: 6px;
+  width: 100%;
+}
+
+/* Анимация для списка пересадок */
+.side-menu-sight-transfer-list.entering,
+.side-menu-sight-transfer-list.entered {
+  max-height: 500px; /* Достаточно большое значение, чтобы вместить все пересадки */
+  opacity: 1;
+  transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+  overflow: hidden;
+}
+
+.side-menu-sight-transfer-list {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out, opacity 0.3s ease-out; /* Анимация при открытии/закрытии */
+}
+
+/* Активное состояние - когда список открыт */
+.side-menu-sight-transfer-list.open {
+  max-height: 500px; /* Достаточно большое значение, чтобы вместить все пересадки */
+  opacity: 1;
+}
